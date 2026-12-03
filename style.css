@@ -1,36 +1,55 @@
+.container{
+  display: flex;
+}
 nav{
+  flex:1;
   padding:5px
 }
 nav a{
+  font-size:20px;
+  flex:1;
   color:black;
   margin:0 10px 0 10px;
   display:inline-block;
-  width:20%;
+  width:15%;
   text-align:center;
+  text-decoration: none;
+  background-color: aliceblue;
+  border-radius:5px;
 }
 
-/* Challenge 7: Make the font for all elements Arial */
 *{
   font-family: Arial;
 }
-/* Challenge 8: Remove the underline for all hyperlinks */
+
 a{
   text-decoration: none;
 }
-
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
   border-bottom: 2px solid black;
 }
 
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-.banner{
+#banner, .footer{
+  flex:1;
   background-color: lightcyan;
   color:lightslategrey;
+  justify-content: center;
+  font-family: sans-serif;
+  font-size: 15px;
+  border-radius: 3px;
+  border: 2px solid rgb(42 147 158);
 }
 
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
+.banner h1{
+  text-align:center;
+}
 .main{
+  flex:1;
+  font-size:20px;
+  text-align:center;
   color:blue;
   font-size:larger;
+}
+nav{
+  background-color:cadetblue;
 }
