@@ -23,7 +23,7 @@ nav a:hover{
 .banner {
   background-image: url("pic1.jpg");
   background-size:cover;
-  height: 200px;
+  height: 150px;
   justify-content: center;
   align-items:center;
 }
@@ -38,7 +38,7 @@ nav a:hover{
 }
 
 .banner h1{
-  /* text-align:center; */
+   text-align:center;
 }
 .main{
   font-size:20px;
@@ -47,6 +47,7 @@ nav a:hover{
 }
 nav{
   background-color:rgb(20, 37, 114);
+  padding: 5px;
 }
 
 #right{
