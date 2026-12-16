@@ -88,3 +88,35 @@ nav{
   flex:1;
   background-color: aquamarine;
 }
+
+.main2 {
+  font-size:20px;
+  text-align:center;
+  color:rgb(75, 85, 141);
+}
+#right2 img {
+  border: solid 7px rgb(247, 107, 27);
+  width: 600px;
+  flex:1;
+  margin: 20px;
+}
+
+.main1 {
+  font-size:20px;
+  text-align:center;
+  color:rgb(75, 85, 141);
+}
+#left1 img {
+  border: solid 15px rgb(243, 203, 223);
+  border-radius: 10px;
+  width: 600px;
+  flex:1;
+  margin: 20px;
+}
+#right1 img {
+  border: solid 15px rgb(243, 203, 223);
+  border-radius: 10px;
+  width: 600px;
+  flex:1;
+  margin: 20px;
+}
