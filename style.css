@@ -120,3 +120,25 @@ nav{
   flex:1;
   margin: 20px;
 }
+.main4{
+  border-radius: 10px;
+  border: 10px solid rgb(119, 70, 233);
+}
+
+.right3 img {
+  border: solid 7px rgb(241, 231, 139);
+  border-radius: 10px;
+  width: 500px;
+  flex:1;
+  margin: 20px;
+}
+.left3 img {
+  border: solid 15px rgb(243, 203, 223);
+  border-radius: 10px;
+  width: 600px;
+  flex:1;
+  margin: 20px;
+}
+.left3 .w{
+  flex-direction: column;
+}
